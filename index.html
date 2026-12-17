@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de registro</title>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <main class="contenedor">
+    <form class="formulario">
+      <h1>Formulario de registro</h1>
+      <p>Completa tus datos para registrarte.</p>
+
+      <label for="nombre">Nombre Completo</label>
+      <input type="text" id="nombre" name="nombre"
+             placeholder="Escribe tu nombre" required>
+
+      <label for="correo">Correo electronico</label>
+      <input type="email" id="correo" name="correo"
+             placeholder="ejemplo@correo.com" required>
+
+      <label for="telefono">Teléfono</label>
+      <input type="tel" id="telefono" name="telefono"
+             placeholder="099 123 4567">
+
+      <label for="fecha">Fecha de nacimiento</label>
+      <input type="date" id="fecha" name="fecha">
+
+      <label for="genero">Género</label>
+      <select id="genero" name="genero" required>
+        <option value="">Selecciona una opción</option>
+        <option value="femenino">Femenino</option>
+        <option value="masculino">Masculino</option>
+        <option value="otro">Otro</option>
+        <option value="prefiero-no-decirlo">Prefiero no decirlo</option>
+      </select>
+
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="4"
+                placeholder="Escribe un mensaje (opcional)"></textarea>
+
+      <label class="aceptacion">
+        <input type="checkbox" name="terminos" required>
+        Acepto los términos y condiciones
+      </label>
+
+      <button type="submit">Registrarme</button>
+      <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+  Visitar Google
+</a>
+    </form>
+  </main>
+</body>
+</html>
+
